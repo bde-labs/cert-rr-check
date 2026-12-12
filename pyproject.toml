@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cert-rr-check"
+version = "0.1.0"
+description = "Check one saved CERT line for certificate type, key tag, algorithm, and base64."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "cert", "rfc4398", "base64", "certificate", "rdata", "dnssec", "checker"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cert-rr-check"
+Issues = "https://github.com/bde-labs/cert-rr-check/issues"
+
+[project.scripts]
+cert-rr-check = "cert_rr_check.cli:main"
+
+[tool.setuptools]
+packages = ["cert_rr_check"]
